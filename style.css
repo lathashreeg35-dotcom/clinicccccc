@@ -2242,990 +2242,25 @@ footer{
     transform: scale(1.06);
 }
 /* =========================================================
-   PREMIUM MOBILE REDESIGN
-   CLINIC WEBSITE
+   MOBILE — BIG PREMIUM CONDITION & DOCTOR CARDS
 ========================================================= */
 
 @media (max-width: 768px) {
 
-    html,
+    /* PAGE WIDTH */
     body {
         width: 100%;
         overflow-x: hidden;
     }
 
-    body {
-        font-size: 14px;
-    }
-
-    /* ================= NAVBAR ================= */
-
-    .navbar {
-        height: 68px;
-        padding: 0 18px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-
-    .logo {
-        font-size: 23px;
-    }
-
-    .menu-btn {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        width: 42px;
-        height: 42px;
-
-        border: 1px solid #ead8dd;
-        border-radius: 50%;
-
-        background: #fff;
-        color: #641b32;
-
-        cursor: pointer;
-    }
-
-    nav.open {
-        position: absolute;
-        top: 68px;
-        left: 12px;
-        right: 12px;
-
-        width: auto;
-
-        padding: 18px;
-
-        display: flex;
-        flex-direction: column;
-        gap: 0;
-
-        background: rgba(255,255,255,.98);
-
-        border-radius: 18px;
-
-        box-shadow: 0 20px 50px rgba(60,20,35,.15);
-
-        z-index: 999;
-    }
-
-    nav.open a {
-        padding: 15px 8px;
-
-        border-bottom: 1px solid #f0e2e6;
-
-        font-size: 12px;
-    }
-
-    nav.open a:last-child {
-        border-bottom: none;
-    }
-
-
-    /* ================= HERO ================= */
-
-    .hero {
-        min-height: auto;
-
-        padding:
-            105px
-            18px
-            45px;
-
-        display: flex;
-        flex-direction: column;
-
-        gap: 28px;
-
-        text-align: center;
-    }
-
-    .hero-copy {
-        width: 100%;
-    }
-
-    .eyebrow {
-        font-size: 8px;
-        letter-spacing: 2px;
-    }
-
-    .hero h1 {
-        margin-top: 12px;
-
-        font-size: clamp(42px, 13vw, 58px);
-
-        line-height: .95;
-    }
-
-    .hero h1 span {
-        font-size: 1.1em;
-    }
-
-    .hero-text {
-        max-width: 340px;
-
-        margin: 20px auto;
-
-        font-size: 12px;
-        line-height: 1.75;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-
-        flex-wrap: wrap;
-
-        gap: 12px;
-    }
-
-    .primary-btn {
-        padding: 14px 19px;
-
-        font-size: 9px;
-    }
-
-    .text-btn {
-        font-size: 10px;
-    }
-
-    .hero-note {
-        margin-top: 22px;
-
-        font-size: 8px;
-
-        line-height: 1.7;
-    }
-
-
-    /* ================= 3D HERO ================= */
-
-    .hero-image,
-    .hero-3d {
-        width: 100%;
-
-        max-width: 100%;
-
-        height: 360px;
-
-        margin: 0 auto;
-    }
-
-    .hero-frame {
-        width: 100%;
-        height: 360px;
-
-        border-radius: 18px;
-
-        box-shadow:
-            0 20px 45px
-            rgba(84,23,44,.14);
-    }
-
-    .hero-frame img {
-        object-position: center;
-    }
-
-    #nailCanvas,
-    #clinicCanvas,
-    canvas {
-        max-width: 100%;
-    }
-
-    .floating-card {
-        left: 10px;
-        bottom: 20px;
-
-        width: 125px;
-
-        padding: 16px;
-
-        border-radius: 12px;
-    }
-
-    .floating-card strong {
-        font-size: 19px;
-    }
-
-
-    /* ================= SECTIONS ================= */
-
     .section {
+        width: 100%;
         padding: 65px 18px;
-    }
-
-    .section-heading {
-        display: block;
-
-        margin-bottom: 28px;
-
-        text-align: left;
-    }
-
-    .section-heading h2 {
-        font-size: 34px;
-
-        line-height: 1;
-    }
-
-    .section-heading > p {
-        max-width: 320px;
-
-        margin-top: 15px;
-
-        font-size: 11px;
-        line-height: 1.7;
-    }
-
-
-    /* =================================================
-       CONDITIONS / ILLNESS
-       TWO CARDS SIDE BY SIDE
-    ================================================= */
-
-    .conditions-grid,
-    .condition-grid,
-    .illness-grid,
-    .conditions,
-    .collections {
-        display: grid;
-
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 12px;
-
-        width: 100%;
-    }
-
-    .condition-card,
-    .illness-card,
-    .condition,
-    .card {
-        min-width: 0;
-
-        padding: 7px;
-
-        border-radius: 16px;
-
-        background: #fff;
-
-        overflow: hidden;
-
-        box-shadow:
-            0 8px 25px
-            rgba(70,20,40,.07);
-
-        transition:
-            transform .35s ease,
-            box-shadow .35s ease;
-    }
-
-    .condition-card:active,
-    .illness-card:active,
-    .condition:active,
-    .card:active {
-        transform: scale(.97);
-    }
-
-    .condition-card img,
-    .illness-card img,
-    .condition img,
-    .card img,
-    .card-image {
-        width: 100%;
-
-        height: 155px;
-
-        object-fit: cover;
-
-        border-radius: 11px;
-
-        display: block;
-    }
-
-    .condition-card h3,
-    .illness-card h3,
-    .condition h3,
-    .card-info b {
-        margin: 10px 3px 5px;
-
-        font-size: 13px;
-
-        line-height: 1.2;
-    }
-
-    .condition-card p,
-    .illness-card p,
-    .condition p,
-    .card-info span {
-        margin: 0 3px 9px;
-
-        font-size: 9px;
-
-        line-height: 1.5;
-
-        color: #806873;
-    }
-
-    .condition-card .icon,
-    .illness-card .icon {
-        width: 32px;
-        height: 32px;
-
-        margin: 8px 3px;
-
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        border-radius: 50%;
-
-        font-size: 13px;
-    }
-
-
-    /* ================= DOCTORS ================= */
-
-    .doctors-grid,
-    .doctor-grid,
-    .doctors {
-        display: grid;
-
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
-
-        gap: 12px;
-
-        width: 100%;
-    }
-
-    .doctor-card,
-    .doctor {
-        min-width: 0;
-
-        background: #fff;
-
-        padding: 7px;
-
-        border-radius: 16px;
-
-        overflow: hidden;
-
-        box-shadow:
-            0 8px 25px
-            rgba(70,20,40,.07);
-
-        transition:
-            transform .35s ease;
-    }
-
-    .doctor-card:active,
-    .doctor:active {
-        transform: scale(.97);
-    }
-
-    .doctor-card img,
-    .doctor img {
-        width: 100%;
-
-        height: 190px;
-
-        object-fit: cover;
-
-        object-position: center top;
-
-        border-radius: 11px;
-
-        display: block;
-
-        transition:
-            transform .6s ease;
-    }
-
-    .doctor-card:hover img,
-    .doctor:hover img {
-        transform: scale(1.04);
-    }
-
-    .doctor-card h3,
-    .doctor h3 {
-        margin: 11px 4px 4px;
-
-        font-family:
-            "Playfair Display",
-            serif;
-
-        font-size: 15px;
-
-        line-height: 1.2;
-
-        color: #641b32;
-    }
-
-    .doctor-card p,
-    .doctor p {
-        margin: 0 4px 5px;
-
-        font-size: 9px;
-
-        line-height: 1.5;
-
-        color: #806873;
-    }
-
-    .doctor-card .specialty,
-    .doctor .specialty {
-        font-size: 8px;
-
-        letter-spacing: .5px;
-
-        color: #a03a57;
-    }
-
-
-    /* ================= ABOUT ================= */
-
-    .about {
-        display: flex;
-
-        flex-direction: column;
-
-        gap: 30px;
-    }
-
-    .about-images {
-        width: 100%;
-
-        min-height: 350px;
-    }
-
-    .about-main {
-        width: 82%;
-
-        height: 330px;
-
-        border-radius: 12px;
-    }
-
-    .about-small {
-        width: 45%;
-
-        height: 170px;
-
-        border-width: 8px;
-
-        border-radius: 10px;
-    }
-
-    .about-copy h2 {
-        font-size: 36px;
-
-        line-height: 1;
-    }
-
-    .about-copy > p:not(.eyebrow) {
-        font-size: 12px;
-
-        line-height: 1.8;
-    }
-
-    .about-stats {
-        gap: 20px;
-
-        justify-content: space-between;
-    }
-
-    .about-stats strong {
-        font-size: 19px;
-    }
-
-    .about-stats span {
-        font-size: 8px;
-    }
-
-
-    /* ================= HOW IT WORKS ================= */
-
-    .steps {
-        display: grid;
-
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
-
-        gap: 10px;
-
-        border: none;
-    }
-
-    .step {
-        padding: 22px 17px;
-
-        border: 1px solid #ead8dd !important;
-
-        border-radius: 15px;
-
-        background: #fff;
-    }
-
-    .step span {
-        font-size: 30px;
-    }
-
-    .step h3 {
-        margin: 7px 0;
-
-        font-size: 18px;
-    }
-
-    .step p {
-        font-size: 9px;
-
-        line-height: 1.6;
-    }
-
-
-    /* ================= REVIEWS ================= */
-
-    .review-grid {
-        display: flex;
-
-        gap: 12px;
-
-        overflow-x: auto;
-
-        scroll-snap-type: x mandatory;
-
-        padding-bottom: 10px;
-
-        scrollbar-width: none;
-    }
-
-    .review-grid::-webkit-scrollbar {
-        display: none;
-    }
-
-    .review-grid article,
-    .review {
-        flex: 0 0 82%;
-
-        min-height: 200px;
-
-        padding: 25px;
-
-        border-radius: 16px;
-
-        scroll-snap-align: start;
-    }
-
-    .review-grid p,
-    .review p {
-        font-size: 13px;
-
-        line-height: 1.7;
-    }
-
-
-    /* ================= CONTACT ================= */
-
-    .contact {
-        margin: 15px;
-
-        padding: 30px 23px;
-
-        border-radius: 20px;
-
-        display: flex;
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 15px;
-    }
-
-    .contact h2 {
-        font-size: 31px;
-
-        line-height: 1.05;
-    }
-
-
-    /* ================= MAP ================= */
-
-    .map-container,
-    .map-box,
-    .location-map {
-        width: 100%;
-
-        height: 260px;
-
-        border-radius: 16px;
-
-        overflow: hidden;
-    }
-
-    .map-container iframe,
-    .map-box iframe,
-    .location-map iframe {
-        width: 100%;
-
-        height: 100%;
-
-        border: 0;
-    }
-
-
-    /* ================= APPOINTMENT ================= */
-
-    .appointment-form,
-    .booking-form {
-        width: 100%;
-
-        padding: 22px;
-
-        border-radius: 18px;
-    }
-
-    .appointment-form input,
-    .appointment-form select,
-    .appointment-form textarea,
-    .booking-form input,
-    .booking-form select,
-    .booking-form textarea {
-        width: 100%;
-
-        min-height: 45px;
-
-        padding: 12px;
-
-        font-size: 12px;
-
-        border-radius: 8px;
-    }
-
-
-    /* ================= MODAL ================= */
-
-    .product-modal {
-        width: calc(100% - 24px);
-
-        max-height: 92vh;
-
-        grid-template-columns: 1fr;
-
-        border-radius: 18px;
-
-        overflow: auto;
-    }
-
-    .gallery {
-        padding: 12px;
-    }
-
-    .main-photo {
-        height: 330px;
-
-        border-radius: 12px;
-
-        overflow: hidden;
-    }
-
-    .thumbs img {
-        height: 65px;
-    }
-
-    .product-details {
-        padding: 28px 20px;
-    }
-
-    .product-details h2 {
-        font-size: 32px;
-    }
-
-
-    /* ================= FOOTER ================= */
-
-    footer {
-        padding: 45px 22px 20px;
-
-        display: grid;
-
-        grid-template-columns:
-            1fr 1fr;
-
-        gap: 30px;
-    }
-
-    .footer-brand {
-        grid-column: 1 / -1;
-    }
-
-    footer h4 {
-        font-size: 14px;
-
-        margin-bottom: 12px;
-    }
-
-    footer a {
-        font-size: 10px;
-
-        margin: 8px 0;
-    }
-
-    .copyright {
-        grid-column: 1 / -1;
-
-        font-size: 8px;
-    }
-}
-
-/* =========================================================
-   FINAL MOBILE LAYOUT — CLEAN & FULL WIDTH
-========================================================= */
-
-@media (max-width: 768px) {
-
-    html,
-    body {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
-    }
-
-    body {
-        margin: 0;
-        padding: 0;
-    }
-
-    /* ---------- NAV ---------- */
-
-    .navbar {
-        width: 100%;
-        height: 68px;
-        padding: 0 20px;
-    }
-
-    .logo {
-        font-size: 23px;
-    }
-
-    .nav-order {
-        display: none;
-    }
-
-    nav {
-        display: none;
-    }
-
-    .menu-btn {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        width: 42px;
-        height: 42px;
-
-        border: 1px solid #ead8dd;
-        border-radius: 50%;
-
-        background: #fff;
-        color: #641b32;
-    }
-
-    nav.open {
-        display: flex;
-
-        position: absolute;
-
-        top: 68px;
-        left: 15px;
-        right: 15px;
-
-        width: auto;
-
-        padding: 10px 18px;
-
-        flex-direction: column;
-        gap: 0;
-
-        background: #fff;
-
-        border-radius: 16px;
-
-        box-shadow:
-            0 15px 40px rgba(50,20,30,.15);
-    }
-
-    nav.open a {
-        padding: 16px 5px;
-
-        border-bottom: 1px solid #eee0e4;
-
-        font-size: 12px;
-    }
-
-
-    /* =====================================================
-       HERO
-    ===================================================== */
-
-    .hero {
-
-        width: 100%;
-
-        min-height: auto;
-
-        padding:
-            105px
-            20px
-            55px;
-
-        display: flex;
-
-        flex-direction: column;
-
-        align-items: center;
-
-        gap: 35px;
-
-        text-align: center;
-    }
-
-    .hero-copy {
-
-        width: 100%;
-        max-width: 500px;
-
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .hero h1 {
-
-        width: 100%;
-
-        margin-top: 14px;
-
-        font-size: 48px;
-
-        line-height: .95;
-    }
-
-    .hero-text {
-
-        width: 100%;
-        max-width: 340px;
-
-        margin: 20px auto;
-
-        font-size: 12px;
-
-        line-height: 1.8;
-    }
-
-    .hero-buttons {
-
-        width: 100%;
-
-        justify-content: center;
-
-        display: flex;
-
-        gap: 12px;
-    }
-
-    .primary-btn {
-
-        padding: 14px 19px;
-
-        font-size: 9px;
-    }
-
-    .hero-image {
-
-        width: 100%;
-
-        max-width: 430px;
-
-        margin: 0 auto;
-
-        justify-self: center;
-    }
-
-    .hero-frame {
-
-        width: 100%;
-
-        height: 380px;
-
-        border-radius: 18px;
-
-        overflow: hidden;
-    }
-
-    .floating-card {
-
-        left: 12px;
-
-        bottom: 18px;
-
-        width: 125px;
-
-        padding: 16px;
-
-        border-radius: 12px;
-    }
-
-
-    /* =====================================================
-       GENERAL SECTION
-    ===================================================== */
-
-    .section {
-
-        width: 100%;
-
-        padding:
-            70px
-            20px;
-    }
-
-    .section-heading {
-
-        width: 100%;
-
-        display: block;
-
-        margin-bottom: 32px;
-    }
-
-    .section-heading h2 {
-
-        font-size: 34px;
-
-        line-height: 1.05;
-    }
-
-    .section-heading > p {
-
-        width: 100%;
-
-        max-width: 350px;
-
-        margin-top: 15px;
-
-        font-size: 11px;
-
-        line-height: 1.7;
     }
 
 
     /* =====================================================
        CONDITIONS
-       FULL WIDTH + 2 CARDS
     ===================================================== */
 
     .conditions-grid,
@@ -3233,456 +2268,267 @@ footer{
     .illness-grid,
     .conditions {
 
-        width: 100%;
+        width: 100% !important;
 
-        display: grid;
+        display: grid !important;
 
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr 1fr !important;
 
-        gap: 14px;
+        gap: 16px !important;
 
-        margin: 0;
+        margin: 0 !important;
+
+        padding: 0 !important;
     }
+
+
+    /* BIG BOX */
 
     .condition-card,
     .illness-card,
     .condition {
 
-        width: 100%;
+        width: 100% !important;
 
-        min-width: 0;
+        min-width: 0 !important;
 
-        padding: 8px;
+        height: 285px !important;
 
-        margin: 0;
+        padding: 9px !important;
 
-        background: #fff;
+        margin: 0 !important;
 
-        border-radius: 17px;
+        background: #ffffff !important;
 
-        overflow: hidden;
+        border-radius: 18px !important;
+
+        overflow: hidden !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
 
         box-shadow:
-            0 8px 25px rgba(60,20,35,.08);
+            0 8px 25px
+            rgba(67, 25, 42, 0.09) !important;
+
+        border: 1px solid #f0e1e5;
     }
+
+
+    /* BIG IMAGE */
 
     .condition-card img,
     .illness-card img,
     .condition img {
 
-        width: 100%;
+        width: 100% !important;
 
-        height: 155px;
+        height: 170px !important;
 
-        display: block;
+        flex-shrink: 0 !important;
 
-        object-fit: cover;
+        object-fit: cover !important;
 
-        border-radius: 12px;
+        object-position: center !important;
+
+        display: block !important;
+
+        border-radius: 13px !important;
+
+        transition: transform .5s ease;
     }
+
+
+    .condition-card:hover img,
+    .illness-card:hover img,
+    .condition:hover img {
+
+        transform: scale(1.04);
+    }
+
+
+    /* TITLE */
 
     .condition-card h3,
     .illness-card h3,
     .condition h3 {
 
-        margin:
-            11px
-            4px
-            5px;
+        margin: 12px 5px 5px !important;
 
         font-family:
             "Playfair Display",
-            serif;
+            serif !important;
 
-        font-size: 15px;
+        font-size: 16px !important;
 
-        line-height: 1.2;
+        font-weight: 600 !important;
 
-        color: #641b32;
+        line-height: 1.15 !important;
+
+        color: #641b32 !important;
     }
+
+
+    /* DESCRIPTION */
 
     .condition-card p,
     .illness-card p,
     .condition p {
 
-        margin:
-            0
-            4px
-            10px;
+        margin: 0 5px !important;
 
-        font-size: 9px;
+        font-family:
+            "DM Sans",
+            sans-serif !important;
 
-        line-height: 1.5;
+        font-size: 9px !important;
 
-        color: #806873;
+        line-height: 1.5 !important;
+
+        color: #806873 !important;
     }
 
 
+
     /* =====================================================
-       DOCTORS
+       DOCTORS — SAME BIG BOX STYLE
     ===================================================== */
 
     .doctors-grid,
     .doctor-grid,
     .doctors {
 
-        width: 100%;
+        width: 100% !important;
 
-        display: grid;
+        display: grid !important;
 
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr 1fr !important;
 
-        gap: 14px;
+        gap: 16px !important;
 
-        margin: 0;
+        margin: 0 !important;
+
+        padding: 0 !important;
     }
+
 
     .doctor-card,
     .doctor {
 
-        width: 100%;
+        width: 100% !important;
 
-        min-width: 0;
+        min-width: 0 !important;
 
-        padding: 8px;
+        height: 315px !important;
 
-        margin: 0;
+        padding: 9px !important;
 
-        background: #fff;
+        margin: 0 !important;
 
-        border-radius: 17px;
+        background: #ffffff !important;
 
-        overflow: hidden;
+        border-radius: 18px !important;
+
+        overflow: hidden !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
 
         box-shadow:
-            0 8px 25px rgba(60,20,35,.08);
+            0 8px 25px
+            rgba(67, 25, 42, 0.09) !important;
+
+        border: 1px solid #f0e1e5;
     }
+
 
     .doctor-card img,
     .doctor img {
 
-        width: 100%;
+        width: 100% !important;
 
-        height: 205px;
+        height: 205px !important;
 
-        display: block;
+        flex-shrink: 0 !important;
 
-        object-fit: cover;
+        object-fit: cover !important;
 
-        object-position: center top;
+        object-position: center top !important;
 
-        border-radius: 12px;
+        display: block !important;
+
+        border-radius: 13px !important;
     }
+
 
     .doctor-card h3,
     .doctor h3 {
 
-        margin:
-            11px
-            4px
-            4px;
+        margin: 12px 5px 4px !important;
 
         font-family:
             "Playfair Display",
-            serif;
+            serif !important;
 
-        font-size: 15px;
+        font-size: 15px !important;
 
-        line-height: 1.2;
+        line-height: 1.15 !important;
 
-        color: #641b32;
+        color: #641b32 !important;
     }
+
 
     .doctor-card p,
     .doctor p {
 
-        margin:
-            0
-            4px
-            8px;
+        margin: 0 5px !important;
 
-        font-size: 9px;
+        font-size: 9px !important;
 
-        line-height: 1.5;
+        line-height: 1.5 !important;
 
-        color: #806873;
+        color: #806873 !important;
     }
 
 
     /* =====================================================
-       ABOUT
+       SECTION HEADINGS
     ===================================================== */
 
-    .about {
+    .section-heading {
 
-        width: 100%;
+        width: 100% !important;
 
-        display: flex;
+        margin-bottom: 32px !important;
 
-        flex-direction: column;
-
-        gap: 35px;
+        text-align: left !important;
     }
 
-    .about-images {
+    .section-heading h2 {
 
-        width: 100%;
+        font-size: 36px !important;
 
-        min-height: 390px;
+        line-height: 1.05 !important;
     }
 
-    .about-main {
-
-        width: 82%;
-
-        height: 340px;
-
-        object-fit: cover;
-
-        border-radius: 12px;
-    }
-
-    .about-small {
-
-        width: 45%;
-
-        height: 180px;
-
-        object-fit: cover;
-
-        border-radius: 10px;
-
-        border-width: 8px;
-    }
-
-    .about-copy h2 {
-
-        font-size: 37px;
-
-        line-height: 1;
-    }
-
-    .about-copy > p:not(.eyebrow) {
-
-        font-size: 12px;
-
-        line-height: 1.8;
-    }
-
-
-    /* =====================================================
-       HOW IT WORKS
-    ===================================================== */
-
-    .steps {
-
-        width: 100%;
-
-        display: grid;
-
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
-
-        gap: 12px;
-
-        border: none;
-    }
-
-    .step {
-
-        width: 100%;
-
-        padding: 22px 16px;
-
-        border:
-            1px solid #ead8dd !important;
-
-        border-radius: 16px;
-
-        background: #fff;
-    }
-
-    .step h3 {
-
-        font-size: 18px;
-    }
-
-    .step p {
-
-        font-size: 9px;
-
-        line-height: 1.6;
-    }
-
-
-    /* =====================================================
-       REVIEWS — HORIZONTAL SWIPE
-    ===================================================== */
-
-    .review-grid {
-
-        width: 100%;
-
-        display: flex;
-
-        gap: 14px;
-
-        overflow-x: auto;
-
-        padding-bottom: 10px;
-
-        scroll-snap-type: x mandatory;
-
-        scrollbar-width: none;
-    }
-
-    .review-grid::-webkit-scrollbar {
-        display: none;
-    }
-
-    .review-grid article {
-
-        flex:
-            0 0
-            calc(100% - 35px);
-
-        min-height: 210px;
-
-        padding: 28px;
-
-        border-radius: 17px;
-
-        scroll-snap-align: start;
-    }
-
-
-    /* =====================================================
-       CONTACT
-    ===================================================== */
-
-    .contact {
-
-        width: calc(100% - 30px);
-
-        margin:
-            20px
-            15px
-            55px;
-
-        padding: 35px 25px;
-
-        border-radius: 20px;
-
-        display: flex;
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 20px;
-    }
-
-    .contact h2 {
-
-        font-size: 30px;
-
-        line-height: 1.05;
-    }
-
-
-    /* =====================================================
-       MAP
-    ===================================================== */
-
-    .map-container,
-    .map-box,
-    .location-map {
-
-        width: 100%;
-
-        height: 270px;
-
-        border-radius: 17px;
-
-        overflow: hidden;
-    }
-
-    .map-container iframe,
-    .map-box iframe,
-    .location-map iframe {
-
-        width: 100%;
-
-        height: 100%;
-
-        border: 0;
-    }
-
-
-    /* =====================================================
-       FOOTER
-    ===================================================== */
-
-    footer {
-
-        width: 100%;
-
-        padding:
-            50px
-            22px
-            25px;
-
-        display: grid;
-
-        grid-template-columns:
-            1fr 1fr;
-
-        gap: 30px;
-    }
-
-    .footer-brand {
-
-        grid-column:
-            1 / -1;
-    }
-
-    .copyright {
-
-        grid-column:
-            1 / -1;
-    }
 }
 
 
 /* =========================================================
-   SMALL PHONE
+   SMALL PHONES
 ========================================================= */
 
 @media (max-width: 430px) {
 
     .section {
 
-        padding-left: 16px;
-        padding-right: 16px;
+        padding-left: 15px !important;
+
+        padding-right: 15px !important;
     }
 
-    .hero {
-
-        padding-left: 16px;
-        padding-right: 16px;
-    }
-
-    .hero h1 {
-
-        font-size: 43px;
-    }
-
-    .hero-frame {
-
-        height: 330px;
-    }
 
     .conditions-grid,
     .condition-grid,
@@ -3692,40 +2538,80 @@ footer{
     .doctor-grid,
     .doctors {
 
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr 1fr !important;
 
-        gap: 10px;
+        gap: 12px !important;
     }
+
+
+    /* STILL BIG BOXES */
+
+    .condition-card,
+    .illness-card,
+    .condition {
+
+        height: 270px !important;
+
+        padding: 8px !important;
+
+        border-radius: 17px !important;
+    }
+
 
     .condition-card img,
     .illness-card img,
     .condition img {
 
-        height: 140px;
+        height: 155px !important;
+
+        border-radius: 12px !important;
     }
+
+
+    .condition-card h3,
+    .illness-card h3,
+    .condition h3 {
+
+        font-size: 15px !important;
+
+        margin-top: 11px !important;
+    }
+
+
+    .condition-card p,
+    .illness-card p,
+    .condition p {
+
+        font-size: 8.5px !important;
+    }
+
+
+    /* DOCTORS */
+
+    .doctor-card,
+    .doctor {
+
+        height: 295px !important;
+
+        padding: 8px !important;
+
+        border-radius: 17px !important;
+    }
+
 
     .doctor-card img,
     .doctor img {
 
-        height: 175px;
+        height: 185px !important;
+
+        border-radius: 12px !important;
     }
 
-    .condition-card h3,
-    .illness-card h3,
-    .condition h3,
+
     .doctor-card h3,
     .doctor h3 {
 
-        font-size: 13px;
+        font-size: 14px !important;
     }
 
-    .condition-card p,
-    .illness-card p,
-    .condition p,
-    .doctor-card p,
-    .doctor p {
-
-        font-size: 8px;
-    }
 }
